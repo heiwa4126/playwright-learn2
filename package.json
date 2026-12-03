@@ -16,7 +16,8 @@
 		"test:e2e": "playwright test",
 		"format": "oxfmt",
 		"lint": "oxlint",
-		"check": "oxfmt && oxlint --fix"
+		"check": "oxfmt && oxlint --fix",
+		"lint-tsc": "tsc --noEmit"
 	},
 	"devDependencies": {
 		"@playwright/test": "^1.65.1",
